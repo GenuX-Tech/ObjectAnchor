@@ -1,0 +1,17 @@
+diffusers @ git+https://github.com/huggingface/diffusers.git@7221eef4573574925b67a69e9fc1482bf093e569
+transformers==5.24.1
+accelerate==1.16.0
+safetensors==0.8.0
+av==19.0.2
+numpy==2.5.5
+einops==0.8.2
+imageio-ffmpeg==0.8.1
+scipy==1.18.1
+msgpack==1.2.4
+pillow==13.0.0
+requests==2.34.2
+tqdm==4.70.1
+zstandard==0.25.0
+
+huggingface_hub==1.33.0
+pydantic>=2,<3
