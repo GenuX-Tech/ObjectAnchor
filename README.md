@@ -90,11 +90,14 @@ Omit `--num-inference-steps` to use the default sampling schedule.
 
 ## Citation
 ```bibtex
-@techreport{ma2026objectanchor,
-  title = {Object Anchor: Scaling Instance-Centric Generative Video Rendering},
-  author = {Ma, Liujia and Hao, Yiming and Xiao, Jiewen and Chen, Yuantao and Xu, Mutian and Han, Xiaoguang},
-  year = {2026},
-  institution = {GenuX},
-  url = {https://genuxtech.com/research/object-anchor/}
+@misc{ma2026objectanchor,
+  title         = {{Object Anchor}: Scaling Instance-Centric Generative Video Rendering},
+  author        = {Ma, Liujia and Hao, Yiming and Xiao, Jiewen and Chen, Yuantao
+                   and Xu, Mutian and Han, Xiaoguang},
+  year          = {2026},
+  eprint        = {2612.14777},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.14777}
 }
 ```
