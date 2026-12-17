@@ -1,0 +1,16 @@
+{
+  "transformer_subfolder": "transformer_ref",
+  "control_time": "target",
+  "lora_power": 1.0,
+  "inst_rope": {
+    "mode": "inst_rope",
+    "geometry_dim": 96,
+    "identity_dim": 16,
+    "identity_encoding": "uniform_slots",
+    "identity_slots": 190,
+    "max_object_distance": 15.0,
+    "branch_reads_lora": true,
+    "branch_values": false,
+    "branch_adaln_single": true
+  }
+}
