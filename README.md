@@ -1,4 +1,6 @@
-<p align="center"><img src="assets/title.png" width="394" alt="Object Anchor"></p>
+<p align="center"><img src="assets/teaser.png" width="100%" alt="Object Anchor teaser"></p>
+
+<h1 align="center">Object Anchor: Scaling Instance-Centric Generative Video Rendering</h1>
 
 <p align="center">Liujia Ma<sup>1,2,*</sup> · Yiming Hao<sup>1,*</sup> · Jiewen Xiao<sup>1</sup> · Yuantao Chen<sup>1</sup> · Mutian Xu<sup>2</sup> · Xiaoguang Han<sup>1,2,3,†</sup><br><b><sup>1</sup> SSE, CUHKSZ &nbsp; <sup>2</sup> GenuX &nbsp; <sup>3</sup> FNii, Shenzhen</b><br><sub><sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</sub></p>
 
@@ -26,6 +28,40 @@ It is achieved by two key contributions:
    attention to reason about observations in consistent object-centric reference coordinates.
 2. **HyperScene**, the largest dataset of real artist-modeled indoor scenes with complete instance-level meshes and
    annotations.
+
+## Examples
+
+### Pushed sofa block
+
+[Surface normal](examples/sofa-block/condition.mp4) · [Reference first frame](examples/sofa-block/first_frame.png) · [Example prompt](examples/sofa-block/prompt.txt)
+
+[![Pushed sofa block: six-panel comparison](examples/sofa-block/comparison.jpg)](examples/sofa-block/comparison.mp4)
+
+[Watch comparison video](examples/sofa-block/comparison.mp4)
+
+### Brick-wall revisit
+
+[Surface normal](examples/brick-wall-revisit/condition.mp4) · [Reference first frame](examples/brick-wall-revisit/first_frame.png) · [Example prompt](examples/brick-wall-revisit/prompt.txt)
+
+[![Brick-wall revisit: six-panel comparison](examples/brick-wall-revisit/comparison.jpg)](examples/brick-wall-revisit/comparison.mp4)
+
+[Watch comparison video](examples/brick-wall-revisit/comparison.mp4)
+
+### Return to the living room
+
+[Surface normal](examples/living-room-revisit/condition.mp4) · [Reference first frame](examples/living-room-revisit/first_frame.png) · [Example prompt](examples/living-room-revisit/prompt.txt)
+
+[![Return to the living room: six-panel comparison](examples/living-room-revisit/comparison.jpg)](examples/living-room-revisit/comparison.mp4)
+
+[Watch comparison video](examples/living-room-revisit/comparison.mp4)
+
+### Forest racing road
+
+[Surface normal](examples/racing-road/condition.mp4) · [Reference first frame](examples/racing-road/first_frame.png) · [Example prompt](examples/racing-road/prompt.txt)
+
+[![Forest racing road: six-panel comparison](examples/racing-road/comparison.jpg)](examples/racing-road/comparison.mp4)
+
+[Watch comparison video](examples/racing-road/comparison.mp4)
 
 ## TODO
 

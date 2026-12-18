@@ -1,0 +1,1 @@
+A cinematic chase-camera shot behind a dark car on a wooded race road. Follow the camera and cars through the gate along the route shown in the Normal control. Keep the road geometry, barriers, and surrounding forest consistent.
