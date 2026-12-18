@@ -33,35 +33,87 @@ It is achieved by two key contributions:
 
 ### Pushed sofa block
 
-[Surface normal](examples/sofa-block/condition.mp4) · [Reference first frame](examples/sofa-block/first_frame.png) · [Example prompt](examples/sofa-block/prompt.txt)
+<table>
+<tr><th width="50%">Surface normal</th><th width="50%">Reference first frame</th></tr>
+<tr>
+<td><a href="examples/sofa-block/condition.mp4"><img src="examples/sofa-block/condition-loop.webp" alt="Looping surface normal"></a></td>
+<td><img src="examples/sofa-block/first_frame.png" alt="Reference first frame"></td>
+</tr>
+</table>
 
-[![Pushed sofa block: six-panel comparison](examples/sofa-block/comparison.jpg)](examples/sofa-block/comparison.mp4)
+<details>
+<summary>Example prompt</summary>
 
-[Watch comparison video](examples/sofa-block/comparison.mp4)
+A photorealistic video of a contemporary living area with dark shelving, a desk, and gray seating. Follow the camera and furniture motion shown in the Normal control. The pushed sofa section moves as a rigid piece and retains its shape and upholstery.
+
+</details>
+
+[![Pushed sofa block: six-panel comparison](examples/sofa-block/comparison-loop.webp)](examples/sofa-block/comparison.mp4)
+
+[Watch full comparison (MP4)](examples/sofa-block/comparison.mp4)
 
 ### Brick-wall revisit
 
-[Surface normal](examples/brick-wall-revisit/condition.mp4) · [Reference first frame](examples/brick-wall-revisit/first_frame.png) · [Example prompt](examples/brick-wall-revisit/prompt.txt)
+<table>
+<tr><th width="50%">Surface normal</th><th width="50%">Reference first frame</th></tr>
+<tr>
+<td><a href="examples/brick-wall-revisit/condition.mp4"><img src="examples/brick-wall-revisit/condition-loop.webp" alt="Looping surface normal"></a></td>
+<td><img src="examples/brick-wall-revisit/first_frame.png" alt="Reference first frame"></td>
+</tr>
+</table>
 
-[![Brick-wall revisit: six-panel comparison](examples/brick-wall-revisit/comparison.jpg)](examples/brick-wall-revisit/comparison.mp4)
+<details>
+<summary>Example prompt</summary>
 
-[Watch comparison video](examples/brick-wall-revisit/comparison.mp4)
+A camera walkthrough of an indoor exhibit with gray brickwork, display panels, and a red freestanding sign. Follow the route in the Normal control. When the camera returns, keep the brick wall gray and preserve the colors and position of the existing displays.
+
+</details>
+
+[![Brick-wall revisit: six-panel comparison](examples/brick-wall-revisit/comparison-loop.webp)](examples/brick-wall-revisit/comparison.mp4)
+
+[Watch full comparison (MP4)](examples/brick-wall-revisit/comparison.mp4)
 
 ### Return to the living room
 
-[Surface normal](examples/living-room-revisit/condition.mp4) · [Reference first frame](examples/living-room-revisit/first_frame.png) · [Example prompt](examples/living-room-revisit/prompt.txt)
+<table>
+<tr><th width="50%">Surface normal</th><th width="50%">Reference first frame</th></tr>
+<tr>
+<td><a href="examples/living-room-revisit/condition.mp4"><img src="examples/living-room-revisit/condition-loop.webp" alt="Looping surface normal"></a></td>
+<td><img src="examples/living-room-revisit/first_frame.png" alt="Reference first frame"></td>
+</tr>
+</table>
 
-[![Return to the living room: six-panel comparison](examples/living-room-revisit/comparison.jpg)](examples/living-room-revisit/comparison.mp4)
+<details>
+<summary>Example prompt</summary>
 
-[Watch comparison video](examples/living-room-revisit/comparison.mp4)
+A photorealistic walkthrough of a softly lit living room with a cream sofa, armchair, stools, and a low wooden table. Follow the camera out of the room and back again. Preserve the identity, placement, and upholstery of the furniture when it reappears.
+
+</details>
+
+[![Return to the living room: six-panel comparison](examples/living-room-revisit/comparison-loop.webp)](examples/living-room-revisit/comparison.mp4)
+
+[Watch full comparison (MP4)](examples/living-room-revisit/comparison.mp4)
 
 ### Forest racing road
 
-[Surface normal](examples/racing-road/condition.mp4) · [Reference first frame](examples/racing-road/first_frame.png) · [Example prompt](examples/racing-road/prompt.txt)
+<table>
+<tr><th width="50%">Surface normal</th><th width="50%">Reference first frame</th></tr>
+<tr>
+<td><a href="examples/racing-road/condition.mp4"><img src="examples/racing-road/condition-loop.webp" alt="Looping surface normal"></a></td>
+<td><img src="examples/racing-road/first_frame.png" alt="Reference first frame"></td>
+</tr>
+</table>
 
-[![Forest racing road: six-panel comparison](examples/racing-road/comparison.jpg)](examples/racing-road/comparison.mp4)
+<details>
+<summary>Example prompt</summary>
 
-[Watch comparison video](examples/racing-road/comparison.mp4)
+A cinematic chase-camera shot behind a dark car on a wooded race road. Follow the camera and cars through the gate along the route shown in the Normal control. Keep the road geometry, barriers, and surrounding forest consistent.
+
+</details>
+
+[![Forest racing road: six-panel comparison](examples/racing-road/comparison-loop.webp)](examples/racing-road/comparison.mp4)
+
+[Watch full comparison (MP4)](examples/racing-road/comparison.mp4)
 
 ## TODO
 
