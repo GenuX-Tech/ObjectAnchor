@@ -162,14 +162,13 @@ The output video is 832 × 480.
 
 ## Citation
 ```bibtex
-@misc{ma2026objectanchor,
-  title         = {{Object Anchor}: Scaling Instance-Centric Generative Video Rendering},
-  author        = {Ma, Liujia and Hao, Yiming and Xiao, Jiewen and Chen, Yuantao
-                   and Xu, Mutian and Han, Xiaoguang},
-  year          = {2026},
-  eprint        = {2612.14777},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2612.14777}
+@misc{ma2026objectanchorscalinginstancecentricgenerative,
+      title={Object Anchor:Scaling Instance-Centric Generative Video Rendering},
+      author={Liujia Ma and Yiming Hao and Jiewen Xiao and Yuantao Chen and Mutian Xu and Xiaoguang Han},
+      year={2026},
+      eprint={2612.14777},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.14777},
 }
 ```
